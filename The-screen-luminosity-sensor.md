@@ -12,9 +12,9 @@ I added also an Oled tiny display and a 9V battery with on-off switch so I it is
 Measurements must be done with a white image on the phone's screen, set in manual control of brightness, set to max.
 
 Below are some example of screen brigthness:
-PC screen: 350-365
-Samsung S6 edge plus: up to 520 with max brightness in manual mode, with a small smd led over the ambient brightness sensor of the phone
-Samsung S6 edge plus: 430-450 with max brightness in manual mode.
-Oppo Reno 2: 360
-Ipad 3 mini: 345
+* PC screen: 350-365
+* Samsung S6 edge plus: up to 520 with max brightness in manual mode, with a small smd led over the ambient brightness sensor of the phone
+* Samsung S6 edge plus: 430-450 with max brightness in manual mode.
+* Oppo Reno 2: 360
+* Ipad 3 mini: 345
 
