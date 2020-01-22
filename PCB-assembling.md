@@ -1,3 +1,6 @@
+The suggested setup is connectiong the DC female plug and the FAN wires to a JST connector male. Then, using a JST connector female on the PCB, it is much easier when you have to open the pritner for maintanance.
+<a href="https://ibb.co/7bY7sdS"><img src="https://i.ibb.co/b7WpcM6/IMG20200122105829.jpg" alt="IMG20200122105829" border="0"></a><br /><a target='_blank'  />
+
 **The Leds of the optical Endstops can interfere with the curing of the resin!** So the following modifications are needed:
 1) Remove the Led from the optical endstop:
 <a href="https://ibb.co/5FdM7LP"><img src="https://i.ibb.co/zJ1nkZz/IMG20200122105918.jpg" alt="IMG20200122105918" border="0"></a><br /><a target='_blank'  />
