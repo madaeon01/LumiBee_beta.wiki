@@ -1,5 +1,5 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/P5yBzMS/Lumi-Bee-turn.gif" alt="Lumi-Bee-turn" border="0"></a>
+<a href="https://ibb.co/LYGJs3C"><img src="https://i.ibb.co/n6WnKFD/Lumi-Bee-img2.jpg" alt="Lumi-Bee-img2" border="0"></a>
 
-Welcome to the LumiBee_beta wiki!
+# Welcome to the LumiBee_beta wiki!
 
 Here you can find a more detailed guide to the current development status of the LumiBee project.
