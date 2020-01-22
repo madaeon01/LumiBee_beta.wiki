@@ -1,5 +1,5 @@
 **PCB Top view**
-
+The main components are Trinamic 2130 used in SPI mode, 10K resistors for the pushbuttons, 100k for the LDR.
 <a href="https://ibb.co/njcWXjf"><img src="https://i.ibb.co/kX8dLX0/IMG20200122105910.jpg" alt="IMG20200122105910" border="0"></a><br /><a target='_blank' />
 
 The suggested setup is to connect the DC female plug and the FAN wires to a JST connector male. Then, using a JST connector female on the PCB, it is much easier when you have to open the printer for maintanance.
