@@ -1,4 +1,4 @@
-# Welcome to the LumiBee_beta wiki!
+# Welcome to the LumiBee wiki!
 
 <a href="https://ibb.co/LYGJs3C"><img src="https://i.ibb.co/n6WnKFD/Lumi-Bee-img2.jpg" alt="Lumi-Bee-img2" border="0"></a>
 
