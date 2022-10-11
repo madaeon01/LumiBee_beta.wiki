@@ -1,6 +1,6 @@
 _In progress, pictures to follow._
 
-# FDM Parts Assembly:
+# FDM Parts Assembly
 
 1. Screw "LumiBee Tray ptB (y)" into "LumiBee tray ptA" until it is fully seated.
 ![Tray Screw 2](https://user-images.githubusercontent.com/6307886/192376169-dc93fc6b-4b17-47a8-a5ba-47fea4472004.png)
