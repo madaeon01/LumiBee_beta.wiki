@@ -3,9 +3,13 @@ _In progress, pictures to follow._
 # FDM Parts Assembly
 
 1. Screw "LumiBee Tray ptB (y)" into "LumiBee tray ptA" until it is fully seated.
+
 ![Tray Screw 2](https://user-images.githubusercontent.com/6307886/192376169-dc93fc6b-4b17-47a8-a5ba-47fea4472004.png)
 
 2. Insert the Lm4uu linear bearings into larger holes on "LumiBee tray ptA".
+
+![Untitled](https://user-images.githubusercontent.com/6307886/195994309-1df440cf-fef4-40ae-ad24-c6d27c146dd6.png)
+
 
    1. They should be snug, but you want them fully seated.
 
@@ -22,6 +26,7 @@ _In progress, pictures to follow._
 6. Use countersunk m3x6 bolts to attach "LumiBee RoundFit conn" to "LumiBee Segment C".
 
 7. Align "LumiBee Segment A", "LumiBee Segment B (y)", and "LumiBee Segment C" on top of each other, such that all the round parts line up.
+
 ![A-B-C](https://user-images.githubusercontent.com/6307886/192376562-87cb7e32-e47b-4171-9538-a1edd32072ff.png)
 
 8. Use two m3x40 bolts, one from each side, to attach "LumiBee Segment A", "LumiBee Round conn (y)", and "LumiBee RoundFit conn".
@@ -45,6 +50,8 @@ _In progress, pictures to follow._
     2. They should also be arranged such that, looking at it forwards or backwards, the inset portions are lower on the left post than the right post.
 
 12. Lay "LumiBee tray ptA" on top of "LumiBee Segment C".
+
+![Untitled2](https://user-images.githubusercontent.com/6307886/195994296-656b7809-d991-406a-bf19-ac6c06586908.png)
 
     1. The large holes on one should line up with the large holes on the other, and vice versa with the small holes.
 
